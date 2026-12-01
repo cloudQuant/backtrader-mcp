@@ -17,7 +17,7 @@ Docs; sources under `docs/`).
 
 ## Distribution contract
 
-- Python 3.10 or newer.
+- Python 3.11 or newer.
 - MCP Python SDK `>=2.0.0,<2.1` (validated at `2.0.0`), using `MCPServer` and
   local stdio.
 - Independent wheel/source distribution; the only accepted Backtrader runtime is
@@ -49,7 +49,7 @@ separate from those corpus records.
 ## Install without changing the base environment
 
 From this directory, create and activate a dedicated virtual environment, then
-install the package. `python` may be any supported Python 3.10+ interpreter:
+install the package. `python` may be any supported Python 3.11+ interpreter:
 
 ```bash
 python -m venv .runtime
@@ -571,7 +571,7 @@ Python 执行或网络传输。
 
 ## 分发契约
 
-- Python 3.10 及以上。
+- Python 3.11 及以上。
 - MCP Python SDK `>=2.0.0,<2.1`（以 `2.0.0` 验证），使用 `MCPServer` 与本地
   stdio。
 - 独立的 wheel / 源码分发；唯一可接受的 Backtrader 运行时是
@@ -599,7 +599,7 @@ wheel 在 `backtrader_mcp/schemas/` 下包含七个 JSON Schema 契约，在
 ## 不改动基础环境的安装
 
 在本目录下创建并激活一个专用虚拟环境，然后安装本包。`python` 可以是任意受支持的
-Python 3.10+ 解释器：
+Python 3.11+ 解释器：
 
 ```bash
 python -m venv .runtime
