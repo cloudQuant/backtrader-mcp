@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- Python `>=3.10,<3.14`
+- Python `>=3.11`
 - The MCP Python SDK `>=2.0.0,<2.1` (validated at `2.0.0`)
 - The only accepted Backtrader runtime is
   [`cloudQuant/backtrader`](https://github.com/cloudQuant/backtrader), pinned
@@ -18,7 +18,7 @@ python -m backtrader_mcp --help
 ```
 
 `constraints/requirements-v2.txt` pins the full dependency closure with
-environment markers for Python 3.10-3.13. The package dependency installs the
+environment markers for Python 3.11-3.14. The package dependency installs the
 pinned CloudQuant Backtrader source; if Backtrader is missing in another
 environment, run:
 

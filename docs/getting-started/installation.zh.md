@@ -2,7 +2,7 @@
 
 ## 环境要求
 
-- Python `>=3.10,<3.14`
+- Python `>=3.11`
 - MCP Python SDK `>=2.0.0,<2.1`（以 `2.0.0` 验证）
 - 唯一可接受的 Backtrader 运行时是
   [`cloudQuant/backtrader`](https://github.com/cloudQuant/backtrader)，固定到
@@ -17,7 +17,7 @@ python -m pip install -c constraints/requirements-v2.txt .
 python -m backtrader_mcp --help
 ```
 
-`constraints/requirements-v2.txt` 以带环境标记的方式固定了 Python 3.10-3.13
+`constraints/requirements-v2.txt` 以带环境标记的方式固定了 Python 3.11-3.14
 的完整依赖闭包。包依赖会安装固定的 CloudQuant Backtrader 源码；其他环境中若
 Backtrader 缺失，可运行：
 

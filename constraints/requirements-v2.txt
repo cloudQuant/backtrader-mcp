@@ -1,8 +1,8 @@
 # Full pinned dependency closure with environment markers for the
-# supported Python range (3.10-3.13). Resolved per-interpreter:
-#   py310: pip install --dry-run --ignore-installed --report /tmp/r310.json \
+# supported Python range (3.11-3.14). Resolved per-interpreter:
+#   py311: pip install --dry-run --ignore-installed --report /tmp/r311.json \
 #     <direct deps + test extras>
-#   py313: same on a 3.13 interpreter
+#   py314: same on a 3.14 interpreter
 # then merged: same version on both ends -> plain pin; divergent versions
 # -> per-version markers. backtrader is a VCS direct reference (pip does
 # not hash-check VCS installs). Do not edit by hand.
